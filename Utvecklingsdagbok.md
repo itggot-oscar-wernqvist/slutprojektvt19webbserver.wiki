@@ -1,14 +1,14 @@
-### 21/3 - 2019
+## 21/3 - 2019
 
-## Idag
+### Idag
 
 Idag skrev jag på projektplanen och påbörjade mitt ER-diagram
 
-## Problem
+### Problem
 
 Inga
 
-## Nästa
+### Nästa
 
 Nästa gång ska jag påbörja arkitekturen och kanske funktionaliteten. 
 
