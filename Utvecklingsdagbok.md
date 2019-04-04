@@ -1,3 +1,18 @@
+## 4/4 - 2019
+
+### Idag
+
+Idag fixade jag klart inloggningssystemet, jag la grunden för att skriva posts och jag började även med upvote-systemet. J
+
+### Problem
+
+Ett problem var hur jag skulle lösa så att den räknade rätt i antalet upvotes. Jag har inte helt fått det att fungera rätt nu men jag har fått funktionen jag har skrivit att summera upvotes i alla fall, så nästa gång ska jag bara få den att lägga in den siffran i databasen. 
+
+### Nästa
+
+Nästa gång ska jag fixa klart upvote-systemet och kanske fundera på CSS och lite sånt. Har jag tid över kan jag fundera på kommentarer.
+
+
 ## 28/3 - 2019
 
 ### Idag
