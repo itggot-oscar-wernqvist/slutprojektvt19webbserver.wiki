@@ -1,3 +1,17 @@
+## 11/4 - 2019
+
+### Idag
+
+Idag fixade jag klart upvotessystemet, jag la grunden för att visa en specifik post. 
+
+### Problem
+
+Ett problem var hur jag skulle lösa så att man kan ta bort sin upvote och ändra till en downvote och så. Jag löste detta genom att lägga till en parameter i min upvote-funktion. Jag fixa det genom att den nu kollar den vilket värde ens upvote hade innan och anpassar vilket värde den stoppar in. Exempel om man har upvoteat och vill downvotea så ligger ens värde på 1 innan och då stoppar man in -2 vilket slutar på -1 då. 1 = upvote -1 = downvote 
+
+### Nästa
+
+Nästa gång ska jag fixa klart så man kan visa bara en post och så ska jag börja med kommentarerna. Jag ska fundera ut hur man kan nesta kommentarerna under varandra. 
+
 ## 4/4 - 2019
 
 ### Idag
