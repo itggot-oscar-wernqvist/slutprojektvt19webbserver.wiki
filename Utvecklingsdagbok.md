@@ -1,3 +1,18 @@
+## 25/4 - 2019
+
+### Idag
+
+Idag fixade jag klart så att man kan visa en specifik post och jag är klar eller nästan klar med kommentarssystemet
+Jag la även till lite säkerhet genom att kolla om sessionen var inloggad på lite fler ställen.
+
+### Problem
+
+Ett problem jag hade var hur jag skulle begränsa så att man bara kunde ta bort sina egna kommentarer och inte andras. Jag löste detta genom att skriva ett villkor i slim-filen som gjorde att delete-knappen enbart visas när comment["user_id"] == session[:user_id]. 
+
+### Nästa
+
+Nästa gång ska jag fundera ut hur man kan nesta kommentarerna under varandra, jag är fortfarande inte helt säker på hur jag ska göra det. Jag ska kanske också fixa upvotes på kommentarerna. Har jag tid ska jag fundera på om man ska kunna sortera efter upvote-count och inte bara efter nyast så som jag har det nu. 
+ 
 ## 11/4 - 2019
 
 ### Idag
