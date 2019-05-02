@@ -1,3 +1,17 @@
+## 2/5 - 2019
+
+### Idag
+
+Idag fixade jag så att man kan lägga in bilder på sin post och så att man kan redigera sin post
+
+### Problem
+
+Ett problem var hur jag skulle få in bilderna i posten utan att de blev över hela sidan och hur stora som helst. Jag begränsade därför till 200*200px i slim. Jag hoppas för övrigt att en img blir escapead automatiskt så att man inte kan hacka sidan den vägen. 
+
+### Nästa
+
+Nästa gång ska jag vara klar
+
 ## 25/4 - 2019
 
 ### Idag
