@@ -21,7 +21,7 @@ Idag fixade jag klart upvotessystemet, jag la grunden för att visa en specifik 
 
 Här är sekvensdiagram på upvote-systemet:
 
-https://i.imgur.com/xHF89Rk.png
+![](https://i.imgur.com/xHF89Rk.png)
 
 
 ### Problem
